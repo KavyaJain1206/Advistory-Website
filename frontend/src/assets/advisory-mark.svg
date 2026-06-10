@@ -1,0 +1,11 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">P K Jain & Associates advisory mark</title>
+  <desc id="desc">An abstract advisory symbol combining structured pillars, a rising path, and a protective frame.</desc>
+  <rect x="8" y="8" width="80" height="80" rx="18" fill="#1E1B18"/>
+  <path d="M25 66V39H34V66H25Z" fill="#E8DDCC"/>
+  <path d="M43.5 66V29H52.5V66H43.5Z" fill="#B08A45"/>
+  <path d="M62 66V45H71V66H62Z" fill="#E8DDCC"/>
+  <path d="M23 69.5H73" stroke="#E8DDCC" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 31C39 38 52.5 22.5 69 27" stroke="#7B2E2F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M65 22L70 27L64 32" stroke="#7B2E2F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

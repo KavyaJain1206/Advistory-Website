@@ -1,0 +1,61 @@
+# .gitignore for repository
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+venv/
+.venv/
+env/
+ENV/
+*.egg
+*.sqlite3
+*.db
+
+# Node / Vite / frontend
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend & backend specific folders
+/frontend/node_modules/
+/frontend/dist/
+/backend/.venv/
+/backend/venv/
+/backend/__pycache__/
+
+# Environment files
+.env
+.env.*
+
+# Editor directories
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Coverage
+.coverage
+coverage.xml
+.pytest_cache/
+
+# Misc
+*.swp
