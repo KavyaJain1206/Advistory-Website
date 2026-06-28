@@ -52,7 +52,7 @@ export default function ServicePage() {
             </div>
           ) : null}
         </ServiceBlock>
-        <ServiceBlock title="Related Services">
+        <ServiceBlock title={service.slug === 'ppp-projects' ? 'Related Services' : 'Other Services'}>
           <div className="related">
             {related.map((item) => (
               <Link className="pill" to={`/services/${item.slug}`} data-link key={item.slug}>

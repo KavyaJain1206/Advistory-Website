@@ -2,14 +2,17 @@ import { Link } from 'react-router-dom';
 import { CtaBand, usePageMetadata } from '../components/PageBlocks';
 import { credentials, serviceExperience, services, visuals } from '../data/siteContent';
 
-function serviceTiles(services) {
-  return services.map((service, index) => (
-    <Link key={service.slug} className="tile link" to={`/services/${service.slug}`} data-link>
-      <span className="number">{String(index + 1).padStart(2, '0')}</span>
-      <h3>{service.title}</h3>
-      <p>{service.description}</p>
-    </Link>
-  ));
+function serviceTiles(filteredServices, allServices) {
+  return filteredServices.map((service) => {
+    const globalIndex = allServices.findIndex((s) => s.slug === service.slug);
+    return (
+      <Link key={service.slug} className="tile link" to={`/services/${service.slug}`} data-link>
+        <span className="number">{String(globalIndex + 1).padStart(2, '0')}</span>
+        <h3>{service.title}</h3>
+        <p>{service.description}</p>
+      </Link>
+    );
+  });
 }
 
 export default function HomePage() {
@@ -61,12 +64,38 @@ export default function HomePage() {
         <div className="inner">
           <div className="section-head">
             <div>
-              <p className="eyebrow">Core Areas of Practice</p>
-              <h2>A comprehensive advisory practice covering the corporate lifecycle.</h2>
+              <p className="eyebrow">Compliance Services</p>
+              <h2>Statutory and environmental compliance frameworks.</h2>
             </div>
-            <p>Each practice area is structured for promoters, SME leadership teams, government bodies, and corporates that need precise guidance at moments where governance, finance, and compliance overlap.</p>
+            <p>Managing MCA compliances, carbon compliance, and organizational HR solutions to ensure corporate and regulatory health.</p>
           </div>
-          <div className="grid cols-3">{serviceTiles(services)}</div>
+          <div className="grid cols-3">{serviceTiles(services.filter(s => ['mca-compliances', 'carbon-compliance', 'hr-solutions'].includes(s.slug)), services)}</div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="inner">
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">PPP & Infrastructure</p>
+              <h2>Public-private partnership structures and bid advisory.</h2>
+            </div>
+            <p>Structuring private sector participation in infrastructure projects and managing the Swiss Challenge Method process.</p>
+          </div>
+          <div className="grid cols-3">{serviceTiles(services.filter(s => s.slug === 'ppp-projects'), services)}</div>
+        </div>
+      </section>
+
+      <section className="section soft">
+        <div className="inner">
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">Other Services</p>
+              <h2>Capital restructuring, transaction readiness, and governance.</h2>
+            </div>
+            <p>From IPO readiness and debt restructuring to promoter dispute resolution and board oversight.</p>
+          </div>
+          <div className="grid cols-3">{serviceTiles(services.filter(s => !['mca-compliances', 'carbon-compliance', 'hr-solutions', 'ppp-projects'].includes(s.slug)), services)}</div>
         </div>
       </section>
       <section className="split feature-split">
@@ -82,7 +111,7 @@ export default function HomePage() {
             <p className="eyebrow">Profile</p>
             <h2>A name built over four decades.</h2>
             <div className="copy">
-              <p>Postgraduate from Delhi School of Economics and Fellow Member of ICSI, CS Pradeep Kumar Jain brings over 40 years of corporate experience spanning state public sector leadership, World Bank advisory exposure, Government of Rajasthan PPP Finance Expert roles, and active private practice advising SMEs and promoter-led businesses.</p>
+              <p>CS Pradeep Kumar Jain began as a corporate advisor, working in multiple areas, and is now leading a team of experts in the corporate advisory field. P K Jain & Associates is an India-based corporate advisory firm where 18 experts in the field have joined the practice and are developing projects, drawing on CS Jain's 40+ years of corporate experience spanning state PSU leadership, World Bank advisory exposure, and Rajasthan PPP Finance Expert roles.</p>
               <div className="signature-list">
                 <div><span>01</span><p>Corporate law and finance experience across PSU, government, and private advisory roles.</p></div>
                 <div><span>02</span><p>Transaction-oriented guidance across capital restructuring, IPO readiness, and promoter matters.</p></div>

@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom';
 import { CtaBand, PageHero, usePageMetadata } from '../components/PageBlocks';
-import { timeline, visuals } from '../data/siteContent';
+import { associates, timeline, visuals } from '../data/siteContent';
 
 export default function AboutPage() {
   usePageMetadata(
@@ -29,13 +30,9 @@ export default function AboutPage() {
             <h2>Experience across corporate law, finance, governance, and public infrastructure.</h2>
           </div>
           <div className="copy">
-            <p>CS Pradeep Kumar Jain began his professional journey as a Lecturer in Accountancy and Economics at Mayo College, Ajmer, before transitioning into corporate secretarial work at Instrumentation Limited, Kota, a Government of India enterprise.</p>
-            <p>He then spent nearly two decades at Rajasthan State Mines Development Corporation, rising to Senior Manager (Finance) and Company Secretary. During this tenure, he managed the transition during the merger of RSMDC with RSMML, a complex restructuring exercise that shaped his understanding of capital structures, joint ventures, and regulatory frameworks.</p>
-            <p>At Rajasthan State Renewable Energy Development Corporation, he served as General Manager (Finance) and Company Secretary, overseeing project financing for wind and solar energy assets including the corporation's 25 MW wind farm at Jaisalmer.</p>
-            <p>His appointment as Associate Professor at HCM Rajasthan Institute of Public Administration reflected his dual command of finance and governance. During this period, he also served on a World Bank assignment on financial assessment and good governance.</p>
-            <p>Returning to RSMML as Deputy General Manager and Company Secretary, CS Jain handled SEBI compliance, IPO and listing matters, joint ventures, and corporate governance for a major state mineral company.</p>
-            <p>From 2013 to 2018, he served as Finance Expert - PPP for the Government of Rajasthan, leading the rollout of the state's infrastructure development plan through Public-Private Partnership mode.</p>
-            <p>Today, through P K Jain & Associates, he advises promoters, SMEs, and corporates across capital restructuring, IPO readiness, corporate debt restructuring, arbitration, and public-private partnership transactions.</p>
+            <p>CS Pradeep Kumar Jain began his professional journey as a corporate advisor, working in multiple areas, and is now leading a team of experts in the corporate advisory field. P K Jain & Associates is an India-based corporate advisory firm. To expand its reach and support complex transactions, 18 experts in the field have joined the practice and are developing projects alongside him, bringing specialized corporate law, finance, and climate compliance expertise.</p>
+            <p>Over his career, CS Jain has managed significant government projects, including serving as Finance Expert - PPP for the Government of Rajasthan, leading the rollout of the state's infrastructure development plan. He previously spent nearly two decades at Rajasthan State Mines Development Corporation as Senior Manager (Finance) and Company Secretary, and served at Rajasthan State Renewable Energy Development Corporation overseeing wind and solar project financing.</p>
+            <p>His appointment as Associate Professor at HCM Rajasthan Institute of Public Administration reflected his command of finance, complemented by a World Bank assignment on financial assessment and good governance. Today, through the firm's network of experts, P K Jain & Associates delivers transaction-oriented guidance across capital restructuring, IPO readiness, debt restructuring, and public-private partnerships.</p>
           </div>
         </div>
       </section>
@@ -65,9 +62,29 @@ export default function AboutPage() {
               <p className="eyebrow">Education & Expertise</p>
               <h2>Grounded in economics, company law, finance, and governance.</h2>
             </div>
-            <p>M.A. Economics - Delhi School of Economics · MBA Economics - IGNOU · Fellow Company Secretary - ICSI · PG Diploma in Labour Laws, Personnel Management & Industrial Relations.</p>
+            <p>Post Graduate from Delhi School of Economics (M.A. Economics), specialization in financial management and taxation · MBA Economics - IGNOU · Fellow Company Secretary - ICSI · PG Diploma in Labour Laws, Personnel Management & Industrial Relations.</p>
           </div>
-          <div className="org-line">{['Capital Restructuring', 'IPO Readiness', 'PPP Projects', 'Joint Ventures', 'Corporate Debt Restructuring', 'Arbitration', 'Private Equity via NBFC', 'Promoter Dispute Resolution', 'Corporate Governance', 'SEBI Compliance'].map((item) => (<span className="pill" key={item}>{item}</span>))}</div>
+          <div className="org-line">{['Capital Restructuring', 'IPO Readiness', 'PPP Projects', 'Joint Ventures', 'Corporate Debt Restructuring', 'Arbitration', 'Private Equity via NBFC', 'Promoter Dispute Resolution', 'Corporate Governance', 'SEBI Compliance', 'Carbon Compliance', 'Complete HR Solution', 'Compliances under MCA', 'Professional Setup Services'].map((item) => (<span className="pill" key={item}>{item}</span>))}</div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="inner">
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">Our Associates</p>
+              <h2>A growing network of corporate, finance, and climate specialists.</h2>
+            </div>
+            <p>Key specialists collaborating on custom transactions, compliance calendars, and environmental frameworks. Select an associate to view their profile.</p>
+          </div>
+          <div className="grid cols-3">
+            {associates.map((associate) => (
+              <Link to={`/associates/${associate.slug}`} className="tile link" data-link key={associate.slug}>
+                <span className="number">{associate.qualification}</span>
+                <h3>{associate.name}</h3>
+                <p>{associate.bio}</p>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
       <CtaBand title="Speak Directly With CS Pradeep Kumar Jain" text="All enquiries are reviewed personally and handled in strict confidence." label="Get in Touch" />

@@ -7,6 +7,100 @@ import structuredFinance from '../assets/structured-finance.png';
 
 export const services = [
   {
+    slug: 'carbon-compliance',
+    title: 'Carbon Compliance',
+    description: 'Carbon compliance trading, carbon credits, and carbon footprint preparation.',
+    audience:
+      'Corporates and entities seeking carbon neutrality, trading carbon credits, and maintaining regulatory compliance.',
+    definition:
+      'Carbon compliance services assist organisations in understanding, measuring, and managing their environmental impact. This includes carbon footprint preparation, compliance trading, and leveraging carbon credits to offset emissions, aligned with global sustainability standards.',
+    work: [
+      'Carbon compliance trading and advisory',
+      'Carbon credits procurement and management',
+      'Carbon footprint preparation and auditing',
+      'Collaboration with fundraising and regulatory experts for compliance structuring',
+      'Guidance on rules and regulations for local and international carbon markets'
+    ],
+    approach:
+      'We collaborate with specialized teams handling regulatory rules and fundraising to design and execute a comprehensive carbon strategy, starting from footprint assessment to credits trading.',
+    why:
+      'Our associate Vaibhav Jain, with credentials in the Global Climate Record, works in collaboration with regulatory experts to deliver structured carbon compliance strategies for businesses.',
+    cta: 'Ready to Explore Carbon Compliance?',
+    seo: 'Carbon Compliance Services Jaipur | Carbon Credit Advisory India'
+  },
+  {
+    slug: 'hr-solutions',
+    title: 'Complete HR Solution',
+    description: 'Training rules, SOP translating, and finance and office manuals setup.',
+    audience:
+      'Growing SMEs, corporates, and public sector undertakings looking to structure their internal HR policy and manuals.',
+    definition:
+      'A Complete HR Solution establishes the internal policy framework, office manuals, standard operating procedures (SOPs), and training guidelines necessary to scale a business professionally and maintain regulatory alignment.',
+    work: [
+      'Drafting training rules and employee development guidelines',
+      'Translating and standardizing SOPs (Standard Operating Procedures)',
+      'Preparing comprehensive office and finance manuals',
+      'Formulating risk management policies and employee handbooks',
+      'Structuring HR policies for new professional setup units'
+    ],
+    approach:
+      'We work with management to document and translate operational workflows into clear, enforceable office manuals and training rules, ensuring consistency and risk reduction.',
+    why:
+      'Led by our HR Specialist Aram Bahl, we bring institutional-grade HR structuring expertise to SMEs and public sector undertakings.',
+    cta: 'Ready to Discuss HR Policies?',
+    seo: 'Complete HR Solutions Jaipur | SME SOP and HR Advisory'
+  },
+  {
+    slug: 'mca-compliances',
+    title: 'Compliances under MCA',
+    description: 'Corporate secretarial and filings under the Ministry of Corporate Affairs.',
+    audience:
+      'Promoters, private limited companies, public unlisted companies, and LLP entities.',
+    definition:
+      'Compliances under MCA refers to the statutory filings, maintenance of registers, and legal adherence required by the Companies Act, 2013 and Limited Liability Partnership Act, 2008 under the Ministry of Corporate Affairs, India.',
+    work: [
+      'Annual ROC filing of financial statements and annual returns',
+      'Maintenance of statutory registers and minute books',
+      'Advisory on board and shareholder meetings and resolutions',
+      'Director identification number (DIN) and digital signature certificates (DSC) procurement',
+      'LLP and company incorporation and restructuring filings',
+      'ROC compliance audit and defect rectification'
+    ],
+    approach:
+      'We manage end-to-end statutory filings and compliance calendars to ensure your business remains in good legal standing, avoiding penalties and governance issues.',
+    why:
+      'With CS Pradeep Kumar Jain\'s four decades of company secretarial practice and ICSI fellowship, our firm has deep fluency in MCA procedures and corporate compliance.',
+    cta: 'Ready to Address MCA Compliances?',
+    seo: 'MCA Compliance Advisory Jaipur | ROC Filings Company Secretary'
+  },
+  {
+    slug: 'ppp-projects',
+    title: 'PPP Projects Advisory',
+    description: 'Government and public-private partnership structuring, bid documentation, and project finance guidance.',
+    audience:
+      'Corporates interested in PPP projects and Swiss Challenge Method',
+    definition:
+      'Public-Private Partnership projects are long-term arrangements between government entities and private sector companies for the delivery of public services or infrastructure. Successful participation requires compliant bid processes, financial modelling, concession agreement understanding, and government-partner relationship management. Swiss Challenge Method applies when innovative government projects have no existing tender process: the Government accepts an initial offer and publishes it publicly for competing bids. If no better offer comes within the specified period, the original proposer wins the project.',
+    work: [
+      'PPP project identification and feasibility assessment',
+      'Go / no-go decision analysis for PPP bids',
+      'Representation in pre-bid meetings and interaction with government project authorities',
+      'PPP financial model preparation and analysis',
+      'Assistance in preparation of RFQ/RFP documents and bid review',
+      'Consortium and JV structuring to meet qualification criteria',
+      'Concession agreement review and negotiation advisory',
+      'Debt syndication assistance and project finance structuring',
+      'Projects in Swiss Challenge Methods'
+    ],
+    approach:
+      'PPP advisory begins with rigorous project screening across financial viability, regulatory context, and competitive landscape. We then structure private-sector participation, prepare bid documents, support financial close, and assist with post-award compliance.',
+    why:
+      'CS Pradeep Kumar Jain served as Finance Expert - PPP for the Government of Rajasthan from 2013 to 2018, helping roll out the state\'s infrastructure development plan through PPP mode. He has prepared bid documents from the government side and understands the process from both public and private perspectives.',
+    cta: 'Ready to Explore Your PPP Opportunity?',
+    seo: 'PPP Projects Advisory Jaipur | Public Private Partnership Consultant Rajasthan',
+    highlight: 'Former Finance Expert - PPP, Government of Rajasthan (2013-2018).'
+  },
+  {
     slug: 'capital-restructuring',
     title: 'Capital Restructuring',
     description: 'Balance sheet optimisation and efficient capital financing for corporates and SMEs.',
@@ -56,33 +150,6 @@ export const services = [
       'CS Pradeep Kumar Jain\'s direct experience in IPO and listing work at RSMML, including SEBI compliance and corporate governance, gives this practice an execution-focused edge.',
     cta: 'Ready to Begin Your IPO Journey?',
     seo: 'IPO Readiness Advisory Jaipur | SME IPO Consultant'
-  },
-  {
-    slug: 'ppp-projects',
-    title: 'PPP Projects Advisory',
-    description: 'Government and public-private partnership structuring, bid documentation, and project finance guidance.',
-    audience:
-      'Private companies, SMEs, investors, and government agencies participating in infrastructure PPP projects, tenders, or Switch Challenge initiatives.',
-    definition:
-      'Public-Private Partnership projects are long-term arrangements between government entities and private sector companies for the delivery of public services or infrastructure. Successful participation requires compliant bid processes, financial modelling, concession agreement understanding, and government-partner relationship management.',
-    work: [
-      'PPP project identification and feasibility assessment',
-      'Go / no-go decision analysis for PPP bids',
-      'Representation in pre-bid meetings and interaction with government project authorities',
-      'PPP financial model preparation and analysis',
-      'Bid document preparation and review',
-      'Consortium and JV structuring to meet qualification criteria',
-      'Concession agreement review and negotiation advisory',
-      'Debt syndication assistance and project finance structuring',
-      'Government of Rajasthan Switch Challenge Projects advisory'
-    ],
-    approach:
-      'PPP advisory begins with rigorous project screening across financial viability, regulatory context, and competitive landscape. We then structure private-sector participation, prepare bid documents, support financial close, and assist with post-award compliance.',
-    why:
-      'CS Pradeep Kumar Jain served as Finance Expert - PPP for the Government of Rajasthan from 2013 to 2018, helping roll out the state\'s infrastructure development plan through PPP mode. He has prepared bid documents from the government side and understands the process from both public and private perspectives.',
-    cta: 'Ready to Explore Your PPP Opportunity?',
-    seo: 'PPP Projects Advisory Jaipur | Public Private Partnership Consultant Rajasthan',
-    highlight: 'Former Finance Expert - PPP, Government of Rajasthan (2013-2018).'
   },
   {
     slug: 'joint-venture',
@@ -192,7 +259,7 @@ export const services = [
     audience:
       'Co-promoters, family-owned businesses, and minority shareholders dealing with ownership or governance conflict.',
     definition:
-      'Promoter disputes can paralyse board decisions, trigger litigation, damage lender relationships, and destroy shareholder value. Resolution requires legal awareness, corporate governance understanding, shareholder rights analysis, and commercial judgement.',
+      'Promoter disputes can paralyse board decisions, trigger litigation, damage lender relationships, and destroy shareholder value. Disputes are common in private limited companies when one promoter gains control and marginalises minority shareholders. Resolution requires legal awareness, corporate governance understanding, shareholder rights analysis, and commercial judgement.',
     work: [
       'Initial dispute assessment across legal basis, governance dimension, and commercial interests',
       'Review of shareholder agreements, articles of association, and board resolutions',
@@ -215,9 +282,9 @@ export const services = [
     title: 'Non-Executive Directorship',
     description: 'Strategic governance, board oversight, and independent director services for SME expansion.',
     audience:
-      'SMEs and mid-size private limited or public unlisted companies seeking stronger board governance ahead of growth, PE, or IPO activity.',
+      'Layman business owners who need accessible explanations, not just professionals, running SMEs or growing businesses.',
     definition:
-      'A Non-Executive Director or Independent Director provides board-level oversight, strategic guidance, and governance credibility without day-to-day management involvement. For growing businesses, the right NED strengthens lender and investor confidence and reduces governance risk.',
+      'A Non-Executive Director or Independent Director provides independent board-level oversight and strategic guidance without day-to-day management involvement. For growing businesses, the right independent director provides governance credibility and strengthens lender/investor confidence.',
     work: [
       'Serving as Non-Executive Director or Independent Director on boards',
       'Attending board, audit committee, and statutory committee meetings',
@@ -234,6 +301,28 @@ export const services = [
       'CS Pradeep Kumar Jain serves as Non-Executive Director of Enertrak Instruments Pvt. Ltd., Jaipur, and as Director of Global Climate Decode. His career across government, PSU, and private sector gives him practical board credibility.',
     cta: 'Ready to Discuss Board Governance?',
     seo: 'Non-Executive Director for SMEs Jaipur | Independent Director India'
+  },
+  {
+    slug: 'professional-setup-services',
+    title: 'Professional Setup Services',
+    description: 'Setting up new public sector undertakings, institutes, Section 8 companies, and risk management policies.',
+    audience:
+      'Promoters, government bodies, non-profits, and educational institutions.',
+    definition:
+      'Professional setup services cover the end-to-end registration, licensing, and structural setup of new entities such as Public Sector Undertakings (PSUs), government institutes, Section 8 non-profit organizations, and drafting of comprehensive Risk Management Policies.',
+    work: [
+      'Incorporation of Section 8 companies (formerly under Section 25 of Companies Act, 1956)',
+      'Structural setup of public sector undertakings (PSUs) and government institutes',
+      'Drafting and implementation of corporate Risk Management Policies',
+      'Registration of charitable and educational organizations under relevant laws',
+      'Inter-departmental and government liaison for entity setup'
+    ],
+    approach:
+      'We handle all legal filings, government coordinating, charter drafting, and policy framing to set up your new entity or institute securely and efficiently.',
+    why:
+      'CS Pradeep Kumar Jain has spent over 20 years in senior PSU roles (RSMDC, RSMML) and worked as a Government PPP Finance Expert, giving him direct insight into public-sector and institutional setups.',
+    cta: 'Ready to Start Your Professional Setup?',
+    seo: 'Professional Setup Services Jaipur | Section 8 Company Registration'
   }
 ];
 
@@ -315,9 +404,9 @@ export const serviceExperience = {
   'ppp-projects': {
     visual: visuals.ppp,
     outcomes: [
-      ['Bid confidence', 'Assess go / no-go before investing time and capital.'],
+      ['Bid confidence', 'Understand project viability before investing time and capital.'],
       ['Finance clarity', 'Understand project viability and lender expectations.'],
-      ['Public-sector fluency', 'Navigate documents, meetings, and concession terms.']
+      ['Public-sector fluency', 'Negotiating documents, meetings, and licensing (concession) terms.']
     ]
   },
   'joint-venture': {
@@ -367,8 +456,82 @@ export const serviceExperience = {
       ['Sharper decisions', 'Bring senior finance and company-law judgement to meetings.'],
       ['Governance discipline', 'Improve policies, committee work, and board procedure.']
     ]
+  },
+  'carbon-compliance': {
+    visual: visuals.governance,
+    outcomes: [
+      ['Carbon Credits', 'Leverage carbon credits and trading to offset emission liabilities.'],
+      ['Footprint Audit', 'Accurate carbon footprint preparation and documentation.'],
+      ['Compliance Alignment', 'Ensure alignment with evolving carbon rules and regulations.']
+    ]
+  },
+  'hr-solutions': {
+    visual: visuals.governance,
+    outcomes: [
+      ['Policy Framework', 'Clear, customized office and finance manuals for operations.'],
+      ['Standardized SOPs', 'Documented and translated standard operating procedures for consistency.'],
+      ['Training Alignment', 'Structured training rules and development paths for staff.']
+    ]
+  },
+  'mca-compliances': {
+    visual: visuals.governance,
+    outcomes: [
+      ['Statutory Filings', 'Timely annual and event-based ROC filings without penalties.'],
+      ['Governance Health', 'Meticulous maintenance of registers, minute books, and board resolutions.']
+    ]
+  },
+  'professional-setup-services': {
+    visual: visuals.finance,
+    outcomes: [
+      ['Section 8 Incorporation', 'Seamless registration of non-profit and charitable entities.'],
+      ['PSU & Institute Setup', 'Expert guidance on structuring public sector and government bodies.'],
+      ['Risk Policy Framing', 'Robust corporate risk management policies aligned with statutory requirements.']
+    ]
   }
 };
+
+export const associates = [
+  {
+    slug: 'vaibhav-jain',
+    name: 'Vaibhav Jain',
+    role: 'Global Climate Record',
+    qualification: 'Climate Compliance Expert',
+    bio: 'Specializes in global climate records, carbon compliance trading, and carbon footprints, collaborating on sustainability frameworks.',
+    details: 'Vaibhav Jain leads environmental and carbon compliance initiatives at Global Climate Record. He collaborates closely with Acharya\'s fundraising and regulatory teams to advise clients on carbon compliance trading, carbon credit sourcing, and footprint audit frameworks.'
+  },
+  {
+    slug: 'priyanka-soni',
+    name: 'Priyanka Soni',
+    role: 'Company Secretary',
+    qualification: 'CS / Company Secretary',
+    bio: 'Expert in corporate secretarial matters, compliance calendar management, and statutory filings under MCA.',
+    details: 'Priyanka Soni is a qualified Company Secretary handling end-to-end secretarial audits, annual MCA filings, board meeting procedures, and corporate governance compliance. She ensures corporate transparency and regulatory health for SMEs and larger entities.'
+  },
+  {
+    slug: 'divyani-jain',
+    name: 'Divyani Jain',
+    role: 'Practicing Chartered Accountant',
+    qualification: 'CA / Chartered Accountant',
+    bio: 'Specializes in financial audits, taxation, restated financial reviews, and capital restructuring compliance.',
+    details: 'Divyani Jain is a practicing Chartered Accountant specializing in restated financial audits, tax planning, capital structuring verification, and advising promoter groups on accounting compliance ahead of transactions.'
+  },
+  {
+    slug: 'abhishek-das',
+    name: 'Abhishek Das',
+    role: 'Environment Specialist',
+    qualification: 'Environmental Scientist',
+    bio: 'Expert in environment metrics and carbon auditing. Previously worked at Climate Decode and Clear Blue (Canadian company) for 1.5–2 years.',
+    details: 'Abhishek Das is an Environment Specialist collaborating on carbon compliance and environmental impact assessments. He previously worked at Climate Decode and Clear Blue (a Canadian environmental advisory firm) for 1.5 to 2 years, building rich expertise in carbon footprint preparation.'
+  },
+  {
+    slug: 'aram-bahl',
+    name: 'Aram Bahl',
+    role: 'HR Specialist',
+    qualification: 'HR Specialist',
+    bio: 'Specializes in drafting training rules, translating SOPs, and formulating office and finance manuals.',
+    details: 'Aram Bahl is a Human Resources Specialist focusing on corporate HR solutions. He advises on drafting office and finance manuals, standardizing SOPs, formulating training rules, and designing risk management frameworks for organizational expansion.'
+  }
+];
 
 export const serviceMenuItems = services.map((service) => ({
   title: service.title,
